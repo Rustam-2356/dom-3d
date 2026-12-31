@@ -25,7 +25,7 @@
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-180.png">
 <link rel="preload" as="script" href="data.js?v=e201e093d0">
-<link rel="modulepreload" href="dom.js?v=abaaf50ec3">
+<link rel="modulepreload" href="dom.js?v=5cb6f8dcb7">
 <meta name="theme-color" content="#3b2e23">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -796,5 +796,5 @@ window.domTour=function(){
 <script>window.__nogl=function(){var l=document.getElementById('load');l.hidden=false;if(/Electron/.test(navigator.userAgent)){document.title='NOGL';setTimeout(function(){if(window.domTour)window.domTour()},4000);document.getElementById('lp').innerHTML='Видеокарта не отвечает. Обычно помогает так:<ol><li>Закрой программу и открой снова.</li><li>Закрой другие игры и 3D-программы.</li><li>Обнови драйвер видеокарты и перезагрузи компьютер.</li></ol><button onclick="location.reload()">Попробовать снова</button>';return}if(window.domTour&&window.DOM_TOUR){try{return window.domTour()}catch(e){console.error(e)}}document.getElementById('lp').innerHTML='Браузер не даёт доступ к видеокарте. Обычно помогает так:<ol><li>Полностью закрой браузер (все окна) и открой снова. В Chrome можно набрать в адресной строке chrome://restart.</li><li>Не держи открытыми несколько вкладок с 3D.</li><li>В настройках браузера, раздел «Система», включи аппаратное ускорение.</li><li>Если не помогло, перезагрузи компьютер или открой в Edge.</li></ol><button onclick="location.reload()">Попробовать снова</button>'};
 addEventListener('error',function(e){var l=document.getElementById('load');if(e.error&&e.error.handled)return;if(l&&!l.hidden){if(/WebGL/.test(e.message||''))return window.__nogl();document.getElementById('lp').textContent='Не удалось запустить 3D: '+(e.message||'не загрузился файл')+'. Обнови страницу или открой её в свежем Chrome, Edge или Safari.'}},true);</script>
 <script src="data.js?v=e201e093d0"></script>
-<script type="module" src="dom.js?v=abaaf50ec3"></script>
+<script type="module" src="dom.js?v=5cb6f8dcb7"></script>
 </body></html>
