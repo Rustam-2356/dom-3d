@@ -25,7 +25,7 @@
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-180.png">
 <link rel="preload" as="script" href="data.js?v=e201e093d0">
-<link rel="modulepreload" href="dom.js?v=ff6c0a75e8">
+<link rel="modulepreload" href="dom.js?v=de561540f0">
 <meta name="theme-color" content="#3b2e23">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -482,6 +482,8 @@ body:is(.intro,.hi,.tour,.phone-sheet-open,.cat) #pwa{visibility:hidden}@media(m
 #rbN{display:grid;place-items:center;width:40px;min-height:36px;padding:0;border:1px solid var(--ln);border-radius:8px;background:#fff}#rbN[hidden],#rbT b[hidden]{display:none!important}#rbN svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}#rbT{grid-template-columns:minmax(0,auto) auto;column-gap:8px;align-items:center}#rbT span,#rbI{grid-column:1/-1}#rbT b{overflow-wrap:anywhere;max-width:260px}#rbI{width:240px;max-width:100%;min-height:40px;border:1px solid #b9ab98;border-radius:8px;padding:0 10px;font-size:16px;background:#fff}#rbI[hidden]{display:none}body.touch #rbN{width:48px;min-height:44px}.phone.phone #rbT{align-items:center}.phone.phone #rbI{flex:1 1 100%}
 /* линейка: подпись точки и предупреждение; дверь выделяется, но джойстик и меню остаются */
 #mlab b.pt{font-size:13px;font-weight:500;padding:1px 7px;margin-top:22px;opacity:.95}#mlab b.bad{background:#a3261b;color:#fff}#mt i{display:block;font-size:14px;font-style:normal;font-weight:600;line-height:1.25;white-space:normal;max-width:340px;opacity:.8}#mt.bad{color:#a3261b}#mt.bad i{opacity:1}#ring button:disabled,#rbF input:disabled{opacity:1;background:none;border-color:transparent;color:inherit}
+/* окно: точки, за которые его растягивают */
+#grips i{position:fixed;left:0;top:0;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid #ff7a1f;box-shadow:0 1px 4px #0008;z-index:3;pointer-events:none}body.cap #grips{visibility:hidden}
 </style>
 <style>/* Изолированная раскладка телефона: класс включает PhoneUI, компьютер не затронут. */
 .phoneOnly{display:none}
@@ -802,5 +804,5 @@ window.domTour=function(){
 <script>window.__nogl=function(){var l=document.getElementById('load');l.hidden=false;if(/Electron/.test(navigator.userAgent)){document.title='NOGL';setTimeout(function(){if(window.domTour)window.domTour()},4000);document.getElementById('lp').innerHTML='Видеокарта не отвечает. Обычно помогает так:<ol><li>Закрой программу и открой снова.</li><li>Закрой другие игры и 3D-программы.</li><li>Обнови драйвер видеокарты и перезагрузи компьютер.</li></ol><button onclick="location.reload()">Попробовать снова</button>';return}if(window.domTour&&window.DOM_TOUR){try{return window.domTour()}catch(e){console.error(e)}}document.getElementById('lp').innerHTML='Браузер не даёт доступ к видеокарте. Обычно помогает так:<ol><li>Полностью закрой браузер (все окна) и открой снова. В Chrome можно набрать в адресной строке chrome://restart.</li><li>Не держи открытыми несколько вкладок с 3D.</li><li>В настройках браузера, раздел «Система», включи аппаратное ускорение.</li><li>Если не помогло, перезагрузи компьютер или открой в Edge.</li></ol><button onclick="location.reload()">Попробовать снова</button>'};
 addEventListener('error',function(e){var l=document.getElementById('load');if(e.error&&e.error.handled)return;if(l&&!l.hidden){if(/WebGL/.test(e.message||''))return window.__nogl();document.getElementById('lp').textContent='Не удалось запустить 3D: '+(e.message||'не загрузился файл')+'. Обнови страницу или открой её в свежем Chrome, Edge или Safari.'}},true);</script>
 <script src="data.js?v=e201e093d0"></script>
-<script type="module" src="dom.js?v=ff6c0a75e8"></script>
+<script type="module" src="dom.js?v=de561540f0"></script>
 </body></html>
